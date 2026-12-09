@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5eee5">
+  <title>Flora — Flowers for Every Feeling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Flora home">flora<span>.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#story">Our story</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchButton" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      </button>
+      <button class="cart-button" id="cartButton" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+        <span id="cartCount">0</span>
+      </button>
+      <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="story">
+      <div class="hero-copy">
+        <p class="eyebrow">Fresh from the garden</p>
+        <h1>Flowers for<br><em>every feeling.</em></h1>
+        <p class="hero-description">Thoughtfully gathered blooms, designed to make ordinary moments feel extraordinary.</p>
+        <a class="primary-button" href="#shop">Explore bouquets <span>→</span></a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=88" alt="Colorful garden flowers in bloom">
+        </div>
+        <div class="season-card">
+          <span>In season</span>
+          <strong>Spring wildflowers</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Picked with love</p>
+          <h2>Seasonal favorites</h2>
+        </div>
+        <div class="filter-tabs" role="group" aria-label="Filter bouquets">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="bright">Bright</button>
+          <button class="filter-tab" data-filter="soft">Soft</button>
+          <button class="filter-tab" data-filter="wild">Wild</button>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="bright">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=900&q=88" alt="Pink and white bouquet">
+            <button class="add-button" aria-label="Add Blushing Garden to bag" data-name="Blushing Garden" data-price="68">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Blushing Garden</h3>
+              <p>Peonies, roses & sweet peas</p>
+            </div>
+            <strong>$68</strong>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="wild">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1507501336603-6e31db2be093?auto=format&fit=crop&w=900&q=88" alt="White flowers in a meadow">
+            <span class="bestseller">Bestseller</span>
+            <button class="add-button" aria-label="Add Meadow Muse to bag" data-name="Meadow Muse" data-price="54">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Meadow Muse</h3>
+              <p>Daisies, chamomile & greenery</p>
+            </div>
+            <strong>$54</strong>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="soft">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=88" alt="Soft pink flower arrangement">
+            <button class="add-button" aria-label="Add Sunday Pink to bag" data-name="Sunday Pink" data-price="72">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Sunday Pink</h3>
+              <p>Ranunculus, tulips & lisianthus</p>
+            </div>
+            <strong>$72</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="occasion-section" id="occasions">
+      <div class="occasion-panel">
+        <p class="eyebrow">A little joy, delivered</p>
+        <h2>What are you<br><em>celebrating?</em></h2>
+        <div class="occasion-links">
+          <a href="#shop"><span>01</span> Birthdays <b>→</b></a>
+          <a href="#shop"><span>02</span> Anniversaries <b>→</b></a>
+          <a href="#shop"><span>03</span> Just because <b>→</b></a>
+        </div>
+      </div>
+      <div class="occasion-image">
+        <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1100&q=88" alt="Lush green leaves">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#">flora<span>.</span></a>
+    <p>Flowers, thoughtfully made.</p>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
+
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <button class="overlay-close" id="closeSearch" aria-label="Close search">×</button>
+    <label for="searchInput">What are you looking for?</label>
+    <div class="search-field">
+      <input id="searchInput" type="search" placeholder="Type a flower or occasion">
+      <button aria-label="Submit search">→</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Added to your bag</div>
+  <script src="script.js"></script>
+</body>
+</html>

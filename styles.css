@@ -194,6 +194,15 @@ img { display: block; width: 100%; }
 }
 .section-heading h2 { font-size: clamp(48px, 5vw, 72px); }
 .section-heading .eyebrow { margin-bottom: 14px; }
+.page-title {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(48px, 5vw, 72px);
+  letter-spacing: -3.5px;
+  line-height: .98;
+  font-weight: 600;
+}
+.page-title em { color: var(--green); font-weight: 500; }
 
 .filter-tabs {
   display: flex;
@@ -296,6 +305,54 @@ img { display: block; width: 100%; }
 .occasion-image { overflow: hidden; }
 .occasion-image img { height: 100%; object-fit: cover; }
 
+.occasion-page-intro {
+  padding: 100px 7.5vw 58px;
+  background: var(--sage);
+}
+.occasion-page-intro .eyebrow { margin-bottom: 18px; }
+.occasion-page-intro > p:last-child {
+  margin: 22px 0 0;
+  max-width: 430px;
+  line-height: 1.7;
+  color: rgba(36,55,45,.76);
+}
+.occasion-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 72px 7.5vw 110px;
+}
+.occasion-card { position: relative; min-width: 0; }
+.occasion-card img { height: 390px; object-fit: cover; margin-bottom: 18px; }
+.occasion-card > span { font-size: 10px; letter-spacing: 1px; }
+.occasion-card h2 {
+  margin: 8px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 600;
+}
+.occasion-card b { font-size: 12px; font-weight: 500; }
+.story-page {
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--cream);
+}
+.story-copy {
+  padding: 90px 8vw;
+  align-self: center;
+}
+.story-copy .page-title { font-size: clamp(54px, 5.7vw, 82px); }
+.story-copy > p:not(.eyebrow) {
+  max-width: 460px;
+  color: rgba(36,55,45,.76);
+  font-size: 15px;
+  line-height: 1.8;
+}
+.story-copy .primary-button { margin-top: 16px; }
+.story-image { min-height: 540px; overflow: hidden; }
+.story-image img { height: 100%; object-fit: cover; }
+
 footer {
   height: 150px;
   padding: 0 4.5vw;
@@ -379,6 +436,9 @@ footer p { justify-self: center; color: rgba(255,255,255,.66); font-size: 12px; 
   .product-image { height: 340px; }
   .occasion-section { grid-template-columns: 55% 45%; height: 560px; }
   .occasion-panel { padding: 70px 6vw; }
+  .occasion-cards { padding: 54px 6vw 80px; gap: 16px; }
+  .occasion-card img { height: 300px; }
+  .story-copy { padding: 70px 6vw; }
 }
 
 @media (max-width: 650px) {
@@ -402,6 +462,14 @@ footer p { justify-self: center; color: rgba(255,255,255,.66); font-size: 12px; 
   .occasion-image { height: 330px; }
   .occasion-panel { padding: 64px 24px 70px; }
   .occasion-panel h2 { font-size: 54px; }
+  .occasion-page-intro { padding: 72px 24px 42px; }
+  .page-title { font-size: 48px; }
+  .occasion-cards { grid-template-columns: 1fr; gap: 34px; padding: 42px 20px 72px; }
+  .occasion-card img { height: 360px; }
+  .story-page { grid-template-columns: 1fr; }
+  .story-copy { padding: 68px 24px; }
+  .story-copy .page-title { font-size: 58px; }
+  .story-image { min-height: 360px; }
   footer { height: 180px; grid-template-columns: 1fr 1fr; }
   footer p { display: none; }
   .footer-links { gap: 14px; }

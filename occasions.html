@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5eee5">
+  <title>Occasions — Flora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Flora home">flora<span>.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="shop.html">Shop</a>
+      <a href="occasions.html" aria-current="page">Occasions</a>
+      <a href="story.html">Our story</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchButton" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      </button>
+      <button class="cart-button" id="cartButton" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+        <span id="cartCount">0</span>
+      </button>
+      <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="occasion-page-intro">
+      <p class="eyebrow">A little joy, delivered</p>
+      <h1 class="page-title">Flowers for every<br><em>occasion.</em></h1>
+      <p>Make the big days brighter and the ordinary ones feel special.</p>
+    </section>
+    <section class="occasion-cards" aria-label="Shop flowers by occasion">
+      <a class="occasion-card" href="shop.html">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=88" alt="Colorful flowers for a birthday">
+        <span>01</span><h2>Birthdays</h2><b>Shop bouquets →</b>
+      </a>
+      <a class="occasion-card" href="shop.html">
+        <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=88" alt="Soft pink flowers for an anniversary">
+        <span>02</span><h2>Anniversaries</h2><b>Shop bouquets →</b>
+      </a>
+      <a class="occasion-card" href="shop.html">
+        <img src="https://images.unsplash.com/photo-1507501336603-6e31db2be093?auto=format&fit=crop&w=900&q=88" alt="Wildflowers to send just because">
+        <span>03</span><h2>Just because</h2><b>Shop bouquets →</b>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html">flora<span>.</span></a>
+    <p>Flowers, thoughtfully made.</p>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+      <a href="mailto:hello@flora.example">Contact</a>
+    </div>
+  </footer>
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <button class="overlay-close" id="closeSearch" aria-label="Close search">×</button>
+    <label for="searchInput">What are you looking for?</label>
+    <div class="search-field">
+      <input id="searchInput" type="search" placeholder="Type a flower or occasion">
+      <button aria-label="Submit search">→</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite">Added to your bag</div>
+  <script src="script.js"></script>
+</body>
+</html>
